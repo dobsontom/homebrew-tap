@@ -1,25 +1,25 @@
 class Lately < Formula
   desc "Update all your developer tools with one command, and know what each release means for your config"
   homepage "https://github.com/dobsontom/lately"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.4.0/lately-aarch64-apple-darwin.tar.xz"
-      sha256 "e85ab8656046f9355256534c688e274c3d1dbf175b5449a598a481b07e3b7441"
+      url "https://github.com/dobsontom/lately/releases/download/v0.4.1/lately-aarch64-apple-darwin.tar.xz"
+      sha256 "4f997432aa28eae64da664c448a51e0528c33758c0653c4888e756f3e18f4511"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.4.0/lately-x86_64-apple-darwin.tar.xz"
-      sha256 "392805972d0be14cc9194cdbeade2dbc0b636b2e05d5d292c17d2ef790a1eaf2"
+      url "https://github.com/dobsontom/lately/releases/download/v0.4.1/lately-x86_64-apple-darwin.tar.xz"
+      sha256 "553c55a2ba4f504de19a5360023a91d42f320ca27eaca2b499ade04526f91353"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.4.0/lately-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "2a8a335436691fcf0797604209827b6ddc26a5e7d5e55126eeab831f9ac375ab"
+      url "https://github.com/dobsontom/lately/releases/download/v0.4.1/lately-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "674ec08697e93b1c74471eb9bb8d9365a5cffcfd106080dd70e1550f142b9fa1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.4.0/lately-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "38af216ff4e1fc7d329221d7f59097ac23404886b063d71ce0ae6e3d60654124"
+      url "https://github.com/dobsontom/lately/releases/download/v0.4.1/lately-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "2722f283cd559b94053b5ab41d0c9e32516f7f914ae664487a589f76db450b00"
     end
   end
   license "MIT"
