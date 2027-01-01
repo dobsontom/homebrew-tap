@@ -1,25 +1,25 @@
 class Lately < Formula
-  desc "Update your tools, and see what changed and whether it matters to you"
+  desc "Update all your command-line tools at once, with release notes, breaking changes, and what affects your config"
   homepage "https://github.com/dobsontom/lately"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.2.0/lately-aarch64-apple-darwin.tar.xz"
-      sha256 "bd71012217d7e59dd427a52d7e9fd1fa4f92d9d9ef83d1cc53a2470d9aabbb8b"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-aarch64-apple-darwin.tar.xz"
+      sha256 "bc2e662e38aa7823b611f2752b1afb4e0531eb3a6514f3012dd155b63bfe25e3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.2.0/lately-x86_64-apple-darwin.tar.xz"
-      sha256 "c613595259517059b984b551e8a51fccfaab611e76e4e84fc96da2e6f72d73b7"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-x86_64-apple-darwin.tar.xz"
+      sha256 "907cdcceb3f12cb5a2fc6dc3ce292cc145a5edb06749e5f53c3b6a0ad0f57ae3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.2.0/lately-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "57fcfa3faaeac243672dee3e20a7729abcce7fb1d145c1f1937d8c317c1d86a9"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7eff5d16b3deb6ff81d44051e993ee3c66dea321b88c63af7c02d1e22ed81709"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.2.0/lately-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "aaeaba0039bb72fbac6f7d7b16bc3b52b307b51596ea5856d4dddd5c5688d253"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "61e378dbd08b5a01894da48338bca2c946e23497f6fddb50deeed349adf36934"
     end
   end
   license "MIT"
