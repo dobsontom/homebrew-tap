@@ -1,25 +1,25 @@
 class Lately < Formula
-  desc "Update all your command-line tools at once, with release notes, breaking changes, and what affects your config"
+  desc "Update all your developer tools with one command, and know what each release means for your config"
   homepage "https://github.com/dobsontom/lately"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-aarch64-apple-darwin.tar.xz"
-      sha256 "69d12af1ce9b7dc09b6263e79c6dc57499437915aeb9888287a40d637d90f0fe"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.2/lately-aarch64-apple-darwin.tar.xz"
+      sha256 "bac1f6a720fd5390de5c920e6da63574548e749ed375c38bb9aa726b03f042d3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-x86_64-apple-darwin.tar.xz"
-      sha256 "f229ad5398986501aa4b8d72b589672545b7d9163eae752ce062b9645c8f075b"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.2/lately-x86_64-apple-darwin.tar.xz"
+      sha256 "2f5eaa19ae87736d390bcf9fe8743fa4c7e0e3a8650d7b7eab08c1b626169aff"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "9e8722557c1540474df5ac4c205551120a1f7ed1c286fffabbbfee19aedecd7b"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.2/lately-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "f0146affb18e3a998f54f90d145ba1940820515c88ac64bb342a5b231dc7be46"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "33cca20eab335a2cee03c820ba394a05d865c983c709b15a7e622e2f881d67fd"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.2/lately-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "05271011bf47cdc814dbb3b3f070f682208e41cd7cd9954cb2165915f1c9c333"
     end
   end
   license "MIT"
