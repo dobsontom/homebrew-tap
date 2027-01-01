@@ -1,25 +1,25 @@
 class Lately < Formula
   desc "Update all your command-line tools at once, with release notes, breaking changes, and what affects your config"
   homepage "https://github.com/dobsontom/lately"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-aarch64-apple-darwin.tar.xz"
-      sha256 "bc2e662e38aa7823b611f2752b1afb4e0531eb3a6514f3012dd155b63bfe25e3"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-aarch64-apple-darwin.tar.xz"
+      sha256 "69d12af1ce9b7dc09b6263e79c6dc57499437915aeb9888287a40d637d90f0fe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-x86_64-apple-darwin.tar.xz"
-      sha256 "907cdcceb3f12cb5a2fc6dc3ce292cc145a5edb06749e5f53c3b6a0ad0f57ae3"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-x86_64-apple-darwin.tar.xz"
+      sha256 "f229ad5398986501aa4b8d72b589672545b7d9163eae752ce062b9645c8f075b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "7eff5d16b3deb6ff81d44051e993ee3c66dea321b88c63af7c02d1e22ed81709"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "9e8722557c1540474df5ac4c205551120a1f7ed1c286fffabbbfee19aedecd7b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dobsontom/lately/releases/download/v0.3.0/lately-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "61e378dbd08b5a01894da48338bca2c946e23497f6fddb50deeed349adf36934"
+      url "https://github.com/dobsontom/lately/releases/download/v0.3.1/lately-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "33cca20eab335a2cee03c820ba394a05d865c983c709b15a7e622e2f881d67fd"
     end
   end
   license "MIT"
